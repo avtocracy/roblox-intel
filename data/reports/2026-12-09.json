@@ -1,0 +1,38 @@
+{
+"dashboard_url":"https://avtocracy.github.io/roblox-intel/",
+"date":"2026-12-09",
+"developer_moves":[
+{"developer":"Uplift Games","score":102.2,"text":"Uplift Games updated [DAY 1🎁] Adopt Me! on Dec 2; players fell 50% in a week (678k → 338k)","type":"update_impact","universe_id":383310974},
+{"developer":"BRAZILIAN SPYDER","score":99.5,"text":"BRAZILIAN SPYDER: players up 98% in a week (50.7k → 100k across 1 game)","type":"player_surge","universe_id":null},
+{"developer":"Bloxburg Development","score":97.1,"text":"Bloxburg Development: players up 128% in a week (8.3k → 18.8k across 1 game)","type":"player_surge","universe_id":null},
+{"developer":"Dress To Impress Group","score":95.8,"text":"Dress To Impress Group updated [🦃] Dress To Impress on Dec 2; players rose 36% in a week (33k → 44.9k)","type":"update_impact","universe_id":5203828273},
+{"developer":"Badimo","score":91.5,"text":"Badimo updated Jailbreak ⛓️‍💥 on Dec 2; players rose 34% in a week (3.6k → 4.8k)","type":"update_impact","universe_id":245662005}
+],
+"developer_moves_total":17,
+"generated_at":"2026-12-09T00:42:39+00:00",
+"health":[
+{"detail":"26 developers from 26 entries","fallback":"","id":"developers-config","label":"Tracked developer list (config/developers.yml)","status":"ok"},
+{"detail":"93 games across 26 developers","fallback":"","id":"developer-games","label":"Developer game lists (games.roblox.com v2)","status":"ok"},
+{"detail":"26 sorts, 951 games","fallback":"","id":"charts","label":"Roblox Charts (explore-api)","status":"ok"},
+{"detail":"1792 of 1870 games","fallback":"","id":"games-api","label":"Game stats (games.roblox.com)","status":"ok"},
+{"detail":"1791 games","fallback":"","id":"votes-api","label":"Likes/dislikes (games.roblox.com)","status":"ok"},
+{"detail":"33 new icons","fallback":"","id":"icons-api","label":"Game icons (thumbnails.roblox.com)","status":"ok"},
+{"detail":"3 new","fallback":"","id":"platform:devforum-announcements","label":"DevForum · Announcements","status":"ok"},
+{"detail":"0 new","fallback":"","id":"platform:devforum-release-notes","label":"DevForum · Release Notes","status":"ok"},
+{"detail":"342 articles linked from the newsroom page; 1 new","fallback":"","id":"platform:roblox-newsroom","label":"Roblox Newsroom (official blog)","status":"ok"},
+{"detail":"3 new commits, 2 meaningful changes, 1 formatting-only edits ignored; 2 new","fallback":"","id":"platform:creator-docs","label":"Creator Docs (official docs repo)","status":"ok"},
+{"detail":"help center API; unchanged; 0 new","fallback":"","id":"platform:devex-faq","label":"DevEx FAQ (Help Center)","status":"ok"},
+{"detail":"6 AI summaries (0 upgraded from earlier keyword summaries), 0 keyword summaries","fallback":"","id":"summarizer","label":"Summaries (local AI on the runner (qwen2.5:3b))","status":"ok"},
+{"detail":"daily message sent","fallback":"","id":"discord","label":"Discord webhook","status":"ok"}
+],
+"highlights":[
+{"kind":"gainer_24h","priority":100,"text":"[**\\[🐴\\] Horse Life**](https://www.roblox.com/games/15696848933) +184% players in 24h (1.6k → 4.5k) · Roleplay & Avatar Sim","universe_id":5422546686},
+{"kind":"gainer_7d","priority":96,"text":"[**\\[UPD3\\] Anime Pixel Legends**](https://www.roblox.com/games/127888232241302) +8,205% players in 7d (6k → 501k) · RPG","universe_id":10774764208},
+{"kind":"gainer_30d","priority":92,"text":"[**\\[FALLEN GENIUS\\] Project Egoist**](https://www.roblox.com/games/107040934010858) +645% players in 30d (262 → 2k) · Sports & Racing","universe_id":7076793942},
+{"kind":"genre_up","priority":88,"text":"Genre **Social** +67% players over 7d (2.8k → 4.6k across 6 games)","universe_id":null},
+{"kind":"breakout","priority":74,"text":"New breakout: [**Snipe For Animals**](https://www.roblox.com/games/134649509355224) (Simulation, 25 days old) · 139k playing, ~3.1M visits/day","universe_id":10776692342}
+],
+"history_days":50,
+"history_note":"",
+"platform":{"counts":{"high":1,"low":0,"medium":5},"featured":[{"importance":"high","source_label":"Creator Docs (official docs repo)","summary":"Updated documentation for Avatar items and Private servers, including new details on private server prompts and player access.","title":"Monetization & DevEx docs updated: Avatar items, Private servers","url":"https://github.com/Roblox/creator-docs/compare/4a833514eec7...016eec04c745","why":"changes monetization rules: \"The prompt uses the price from your private server settings. It only lets players create a new…\""}]}
+}
