@@ -1,0 +1,38 @@
+{
+"dashboard_url":"https://avtocracy.github.io/roblox-intel/",
+"date":"2026-12-10",
+"developer_moves":[
+{"developer":"Rumble Studios","score":90.0,"text":"Rumble Studios: players up 73% in a week (9.3k → 16.1k across 9 games)","type":"player_surge","universe_id":null},
+{"developer":"Blocks Creations","score":89.2,"text":"Bibi & Didi Obby 🐼🐻 [1-2-3 Player] changed owner: GiveMeYourBlocks → Blocks Creations · 3.6k playing","type":"ownership_change","universe_id":10769075057},
+{"developer":"BIG Games Pets","score":87.4,"text":"BIG Games Pets: players up 45% in a week (138k → 200k across 6 games)","type":"player_surge","universe_id":null},
+{"developer":"Nosniy Games","score":86.5,"text":"Nosniy Games: players down 49% in a week (138k → 70.8k across 6 games)","type":"player_drop","universe_id":null},
+{"developer":"Brookhaven by Voldex","score":83.5,"text":"Brookhaven by Voldex: players down 28% in a week (359k → 260k across 1 game)","type":"player_drop","universe_id":null}
+],
+"developer_moves_total":10,
+"generated_at":"2026-12-10T05:03:12+00:00",
+"health":[
+{"detail":"26 developers from 26 entries","fallback":"","id":"developers-config","label":"Tracked developer list (config/developers.yml)","status":"ok"},
+{"detail":"93 games across 26 developers","fallback":"","id":"developer-games","label":"Developer game lists (games.roblox.com v2)","status":"ok"},
+{"detail":"26 sorts, 949 games","fallback":"","id":"charts","label":"Roblox Charts (explore-api)","status":"ok"},
+{"detail":"1795 of 1869 games","fallback":"","id":"games-api","label":"Game stats (games.roblox.com)","status":"ok"},
+{"detail":"1794 games","fallback":"","id":"votes-api","label":"Likes/dislikes (games.roblox.com)","status":"ok"},
+{"detail":"24 new icons","fallback":"","id":"icons-api","label":"Game icons (thumbnails.roblox.com)","status":"ok"},
+{"detail":"4 new","fallback":"","id":"platform:devforum-announcements","label":"DevForum · Announcements","status":"ok"},
+{"detail":"1 new","fallback":"","id":"platform:devforum-release-notes","label":"DevForum · Release Notes","status":"ok"},
+{"detail":"342 articles linked from the newsroom page; 0 new","fallback":"","id":"platform:roblox-newsroom","label":"Roblox Newsroom (official blog)","status":"ok"},
+{"detail":"1 new commits, 0 meaningful changes, 3 formatting-only edits ignored; 0 new","fallback":"","id":"platform:creator-docs","label":"Creator Docs (official docs repo)","status":"ok"},
+{"detail":"help center API; unchanged; 0 new","fallback":"","id":"platform:devex-faq","label":"DevEx FAQ (Help Center)","status":"ok"},
+{"detail":"5 AI summaries (0 upgraded from earlier keyword summaries), 0 keyword summaries","fallback":"","id":"summarizer","label":"Summaries (local AI on the runner (qwen2.5:3b))","status":"ok"},
+{"detail":"daily message sent","fallback":"","id":"discord","label":"Discord webhook","status":"ok"}
+],
+"highlights":[
+{"kind":"gainer_24h","priority":100,"text":"[**คนใต้เนทีฟ - Native Southerner**](https://www.roblox.com/games/129481103505596) +452% players in 24h (7.6k → 42k) · Simulation","universe_id":10775400864},
+{"kind":"gainer_7d","priority":96,"text":"[**\\[UPD3\\] Anime Pixel Legends**](https://www.roblox.com/games/127888232241302) +5,887% players in 7d (12.6k → 757k) · RPG","universe_id":10774764208},
+{"kind":"gainer_30d","priority":92,"text":"[**\\[SURVIVAL\\] NIGHT WITH OPAH**](https://www.roblox.com/games/91246277860636) +2,778% players in 30d (856 → 24.6k) · Survival","universe_id":10772066587},
+{"kind":"genre_up","priority":88,"text":"Genre **RPG** +138% players over 7d (526k → 1.3M across 103 games)","universe_id":null},
+{"kind":"breakout","priority":74,"text":"New breakout: [**Snipe For Animals**](https://www.roblox.com/games/134649509355224) (Simulation, 26 days old) · 172k playing, ~3.5M visits/day","universe_id":10776692342}
+],
+"history_days":51,
+"history_note":"",
+"platform":{"counts":{"high":0,"low":2,"medium":3},"featured":[]}
+}
