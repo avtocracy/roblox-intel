@@ -1,0 +1,38 @@
+{
+"dashboard_url":"https://avtocracy.github.io/roblox-intel/",
+"date":"2026-12-18",
+"developer_moves":[
+{"developer":"Paradoxum Games","score":99.0,"text":"Paradoxum Games: players up 487% in a week (9.6k → 56.5k across 4 games)","type":"player_surge","universe_id":null},
+{"developer":"Bloxburg Development","score":95.1,"text":"Bloxburg Development updated [🛠️] Welcome to Bloxburg  on Dec 11; players rose 43% in a week (9.5k → 13.5k)","type":"update_impact","universe_id":88070565},
+{"developer":"Splitting Point Studios","score":92.1,"text":"[VEHICLES] Ragdoll Restaurant changed owner: • DELTA • → Splitting Point Studios · 19.1k playing","type":"ownership_change","universe_id":10779094138},
+{"developer":"Eyrie Softworks","score":89.8,"text":"[RANKED] Killstreak FFA changed owner: MoonriseStudio → Eyrie Softworks · 5k playing","type":"ownership_change","universe_id":10777546554},
+{"developer":"[ Content Deleted 5774246 ]","score":86.7,"text":"[ Content Deleted 5774246 ]: players up 58% in a week (12.3k → 19.4k across 2 games)","type":"player_surge","universe_id":null}
+],
+"developer_moves_total":18,
+"generated_at":"2026-12-18T18:53:21+00:00",
+"health":[
+{"detail":"26 developers from 26 entries","fallback":"","id":"developers-config","label":"Tracked developer list (config/developers.yml)","status":"ok"},
+{"detail":"92 games across 26 developers","fallback":"","id":"developer-games","label":"Developer game lists (games.roblox.com v2)","status":"ok"},
+{"detail":"26 sorts, 960 games","fallback":"","id":"charts","label":"Roblox Charts (explore-api)","status":"ok"},
+{"detail":"1882 of 1953 games","fallback":"","id":"games-api","label":"Game stats (games.roblox.com)","status":"ok"},
+{"detail":"1881 games","fallback":"","id":"votes-api","label":"Likes/dislikes (games.roblox.com)","status":"ok"},
+{"detail":"25 new icons","fallback":"","id":"icons-api","label":"Game icons (thumbnails.roblox.com)","status":"ok"},
+{"detail":"0 new","fallback":"","id":"platform:devforum-announcements","label":"DevForum · Announcements","status":"ok"},
+{"detail":"0 new","fallback":"","id":"platform:devforum-release-notes","label":"DevForum · Release Notes","status":"ok"},
+{"detail":"349 articles linked from the newsroom page; 1 new","fallback":"","id":"platform:roblox-newsroom","label":"Roblox Newsroom (official blog)","status":"ok"},
+{"detail":"1 new commits, 2 meaningful changes; 2 new","fallback":"","id":"platform:creator-docs","label":"Creator Docs (official docs repo)","status":"ok"},
+{"detail":"help center API; unchanged; 0 new","fallback":"","id":"platform:devex-faq","label":"DevEx FAQ (Help Center)","status":"ok"},
+{"detail":"3 AI summaries (0 upgraded from earlier keyword summaries), 0 keyword summaries","fallback":"","id":"summarizer","label":"Summaries (local AI on the runner (qwen2.5:3b))","status":"ok"},
+{"detail":"daily message sent","fallback":"","id":"discord","label":"Discord webhook","status":"ok"}
+],
+"highlights":[
+{"kind":"gainer_24h","priority":100,"text":"[**911 operator simulator**](https://www.roblox.com/games/115015965869678) +1,120% players in 24h (1.9k → 23.4k) · Simulation","universe_id":10774761250},
+{"kind":"breakout","priority":94,"text":"New breakout: [**Anime Pixel Legends**](https://www.roblox.com/games/127888232241302) (RPG, 43 days old) · 1.1M playing, ~5.5M visits/day","universe_id":10774764208},
+{"kind":"gainer_30d","priority":92,"text":"[**\\[🎄\\]Momo City \\[Beta\\]**](https://www.roblox.com/games/131856811555630) +2,260% players in 30d (323 → 7.6k) · Roleplay & Avatar Sim","universe_id":7084172542},
+{"kind":"genre_up","priority":88,"text":"Genre **Entertainment** +147% players over 7d (25.6k → 63.2k across 49 games)","universe_id":null},
+{"kind":"abs_gainer_24h","priority":75,"text":"[**Brookhaven 🏡RP**](https://www.roblox.com/games/4924922222) added the most players in 24h: +78.3k (now 538k)","universe_id":1686885941}
+],
+"history_days":59,
+"history_note":"",
+"platform":{"counts":{"high":0,"low":0,"medium":3},"featured":[]}
+}
