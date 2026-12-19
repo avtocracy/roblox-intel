@@ -1,0 +1,38 @@
+{
+"dashboard_url":"https://avtocracy.github.io/roblox-intel/",
+"date":"2026-12-19",
+"developer_moves":[
+{"developer":"Dress To Impress Group","score":109.8,"text":"Dress To Impress Group updated [⏳] Dress To Impress on Dec 12; players rose 145% in a week (37.3k → 91.3k)","type":"update_impact","universe_id":5203828273},
+{"developer":"Paradoxum Games","score":107.0,"text":"Paradoxum Games updated Tower Defense Simulator on Dec 12; players rose 97% in a week (13.3k → 26.2k)","type":"update_impact","universe_id":1176784616},
+{"developer":"Brookhaven by Voldex","score":102.9,"text":"Brookhaven by Voldex updated Brookhaven 🏡RP on Dec 12; players rose 49% in a week (392k → 584k)","type":"update_impact","universe_id":1686885941},
+{"developer":"Rumble Studios","score":98.3,"text":"Rumble Studios updated [🌌PT2] Bubble Gum Simulator INFINITY on Dec 12; players fell 61% in a week (27.6k → 10.8k)","type":"update_impact","universe_id":6504986360},
+{"developer":"BIG Games Pets","score":91.1,"text":"BIG Games Pets: players up 64% in a week (60.9k → 100k across 6 games)","type":"player_surge","universe_id":null}
+],
+"developer_moves_total":18,
+"generated_at":"2026-12-19T18:24:08+00:00",
+"health":[
+{"detail":"26 developers from 26 entries","fallback":"","id":"developers-config","label":"Tracked developer list (config/developers.yml)","status":"ok"},
+{"detail":"92 games across 26 developers","fallback":"","id":"developer-games","label":"Developer game lists (games.roblox.com v2)","status":"ok"},
+{"detail":"26 sorts, 964 games","fallback":"","id":"charts","label":"Roblox Charts (explore-api)","status":"ok"},
+{"detail":"1893 of 1967 games","fallback":"","id":"games-api","label":"Game stats (games.roblox.com)","status":"ok"},
+{"detail":"1892 games","fallback":"","id":"votes-api","label":"Likes/dislikes (games.roblox.com)","status":"ok"},
+{"detail":"29 new icons","fallback":"","id":"icons-api","label":"Game icons (thumbnails.roblox.com)","status":"ok"},
+{"detail":"2 new","fallback":"","id":"platform:devforum-announcements","label":"DevForum · Announcements","status":"ok"},
+{"detail":"0 new","fallback":"","id":"platform:devforum-release-notes","label":"DevForum · Release Notes","status":"ok"},
+{"detail":"349 articles linked from the newsroom page; 0 new","fallback":"","id":"platform:roblox-newsroom","label":"Roblox Newsroom (official blog)","status":"ok"},
+{"detail":"1 new commits, 1 meaningful changes, 1 formatting-only edits ignored; 1 new","fallback":"","id":"platform:creator-docs","label":"Creator Docs (official docs repo)","status":"ok"},
+{"detail":"help center API; unchanged; 0 new","fallback":"","id":"platform:devex-faq","label":"DevEx FAQ (Help Center)","status":"ok"},
+{"detail":"3 AI summaries (0 upgraded from earlier keyword summaries), 0 keyword summaries","fallback":"","id":"summarizer","label":"Summaries (local AI on the runner (qwen2.5:3b))","status":"ok"},
+{"detail":"daily message sent","fallback":"","id":"discord","label":"Discord webhook","status":"ok"}
+],
+"highlights":[
+{"kind":"gainer_24h","priority":100,"text":"[**Noobs in Combat (V6.2)**](https://www.roblox.com/games/111378994434405) +654% players in 24h (178 → 1.3k) · Strategy","universe_id":10777161733},
+{"kind":"gainer_7d","priority":96,"text":"[**\\[5x WEEKEND\\] Farm Egg Evolution**](https://www.roblox.com/games/137170053736087) +9,278% players in 7d (118 → 11.1k) · Simulation","universe_id":10767440283},
+{"kind":"breakout","priority":94,"text":"New breakout: [**Anime Pixel Legends**](https://www.roblox.com/games/127888232241302) (RPG, 44 days old) · 782k playing, ~6M visits/day","universe_id":10774764208},
+{"kind":"gainer_30d","priority":92,"text":"[**\\[CHROLLO\\] Anime Final Quest**](https://www.roblox.com/games/100744519298647) +2,774% players in 30d (150 → 4.3k) · RPG","universe_id":7798947148},
+{"kind":"genre_up","priority":88,"text":"Genre **Sports & Racing** +113% players over 7d (253k → 537k across 76 games)","universe_id":null}
+],
+"history_days":60,
+"history_note":"",
+"platform":{"counts":{"high":0,"low":0,"medium":3},"featured":[]}
+}
