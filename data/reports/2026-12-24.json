@@ -1,0 +1,37 @@
+{
+"dashboard_url":"https://avtocracy.github.io/roblox-intel/",
+"date":"2026-12-24",
+"developer_moves":[
+{"developer":"BRAZILIAN SPYDER","score":103.4,"text":"BRAZILIAN SPYDER: players up 533% in a week (110k → 697k across 1 game)","type":"player_surge","universe_id":null},
+{"developer":"Badimo","score":96.4,"text":"Badimo: players up 132% in a week (5.3k → 12.2k across 2 games)","type":"player_surge","universe_id":null},
+{"developer":"Gamer Robot Inc","score":58.4,"text":"Gamer Robot Inc renamed Blox Fruits → [☠️] Blox Fruits","type":"renamed","universe_id":994732206},
+{"developer":"Fisching","score":57.7,"text":"Fisching renamed Fisch🎄❄️[NORTHERN] → Fisch🎄[✨MERRYLIGHT]","type":"renamed","universe_id":5750914919},
+{"developer":"Uplift Games","score":57.2,"text":"Uplift Games renamed [DAY 23 🎁] Adopt Me! → [DAY 24 🎁] Adopt Me!","type":"renamed","universe_id":383310974}
+],
+"developer_moves_total":12,
+"generated_at":"2026-12-24T19:59:21+00:00",
+"health":[
+{"detail":"26 developers from 26 entries","fallback":"","id":"developers-config","label":"Tracked developer list (config/developers.yml)","status":"ok"},
+{"detail":"92 games across 26 developers","fallback":"","id":"developer-games","label":"Developer game lists (games.roblox.com v2)","status":"ok"},
+{"detail":"26 sorts, 972 games","fallback":"","id":"charts","label":"Roblox Charts (explore-api)","status":"ok"},
+{"detail":"1933 of 2013 games","fallback":"","id":"games-api","label":"Game stats (games.roblox.com)","status":"ok"},
+{"detail":"1932 games","fallback":"","id":"votes-api","label":"Likes/dislikes (games.roblox.com)","status":"ok"},
+{"detail":"19 new icons","fallback":"","id":"icons-api","label":"Game icons (thumbnails.roblox.com)","status":"ok"},
+{"detail":"0 new","fallback":"","id":"platform:devforum-announcements","label":"DevForum · Announcements","status":"ok"},
+{"detail":"0 new","fallback":"","id":"platform:devforum-release-notes","label":"DevForum · Release Notes","status":"ok"},
+{"detail":"350 articles linked from the newsroom page; 0 new","fallback":"","id":"platform:roblox-newsroom","label":"Roblox Newsroom (official blog)","status":"ok"},
+{"detail":"1 new commits, 0 meaningful changes; 0 new","fallback":"","id":"platform:creator-docs","label":"Creator Docs (official docs repo)","status":"ok"},
+{"detail":"help center API; unchanged; 0 new","fallback":"","id":"platform:devex-faq","label":"DevEx FAQ (Help Center)","status":"ok"},
+{"detail":"daily message sent","fallback":"","id":"discord","label":"Discord webhook","status":"ok"}
+],
+"highlights":[
+{"kind":"gainer_24h","priority":100,"text":"[**\\[SLUSHII SEASON\\] Beat Battle**](https://www.roblox.com/games/75605211243454) +762% players in 24h (205 → 1.8k) · Entertainment","universe_id":9800616505},
+{"kind":"gainer_7d","priority":96,"text":"[**❄️\\[TEMPURUS\\] Arcane Lineage**](https://www.roblox.com/games/10595058975) +1,188% players in 7d (111 → 1.4k) · RPG","universe_id":3846592040},
+{"kind":"breakout","priority":94,"text":"New breakout: [**Anime Pixel Legends**](https://www.roblox.com/games/127888232241302) (RPG, 49 days old) · 1.1M playing, ~7.5M visits/day","universe_id":10774764208},
+{"kind":"gainer_30d","priority":92,"text":"[**Anime Reborn \\[⚔️TYBW UPDATE\\]**](https://www.roblox.com/games/17046374415) +3,523% players in 30d (304 → 11k) · Strategy","universe_id":5844593548},
+{"kind":"genre_up","priority":88,"text":"Genre **Simulation** +37% players over 7d (3.2M → 4.4M across 524 games)","universe_id":null}
+],
+"history_days":65,
+"history_note":"",
+"platform":{"counts":{"high":0,"low":0,"medium":0},"featured":[]}
+}
